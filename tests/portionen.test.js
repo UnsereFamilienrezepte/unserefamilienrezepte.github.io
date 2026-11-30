@@ -5,7 +5,7 @@ const vm = require('node:vm');
 
 const script = fs.readFileSync('assets/js/portionen.js', 'utf8');
 
-function recipe(href, { base = 4, min = 1, max = 12, step = 1, kind = 'Portionen' } = {}) {
+function recipe(href, { base = 4, min = 1, max = 12, step = 1, kind = 'Portionen', amountData = { amount: '8', step: '1', unit: 'g' }, amountText = '8 g' } = {}) {
   const listeners = {};
   const input = {
     value: String(base), min: String(min), max: String(max), step: String(step),
@@ -13,7 +13,7 @@ function recipe(href, { base = 4, min = 1, max = 12, step = 1, kind = 'Portionen
     setCustomValidity(message) { this.error = message; },
   };
   const message = { textContent: '' };
-  const amount = { dataset: { amount: '8', step: '1', unit: 'g' }, textContent: '8 g' };
+  const amount = { dataset: amountData, textContent: amountText };
   const control = {
     dataset: { base: String(base), kind }, hidden: true,
     querySelector: selector => selector === 'input' ? input : message,
@@ -78,4 +78,13 @@ test('restores quantities when browser history changes', () => {
   r.listeners.popstate();
   assert.equal(r.input.value, '4');
   assert.equal(r.amount.textContent, '8 g');
+});
+
+
+test('shows pinches for small salt quantities', () => {
+  const settings = { amountData: { amount: '1', step: '1', unit: 'TL', smallFactor: '8' }, amountText: '1 TL' };
+  for (const [count, expected] of [['1', '2 Prisen'], ['2', '4 Prisen'], ['3', '6 Prisen'], ['4', '1 TL'], ['8', '2 TL']]) {
+    const r = recipe('https://example.test/recipe?menge=' + count, settings);
+    assert.equal(r.amount.textContent, expected);
+  }
 });

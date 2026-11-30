@@ -33,7 +33,13 @@
     amounts.forEach(element => {
       if (count === base) { element.textContent = originals.get(element); return; }
       const step = Number(element.dataset.step);
-      const amount = rounded(Number(element.dataset.amount) * count / base, step);
+      const scaled = Number(element.dataset.amount) * count / base;
+      if (element.dataset.smallFactor && scaled < 1) {
+        const pinches = Math.max(1, Math.round(scaled * Number(element.dataset.smallFactor)));
+        element.textContent = `${pinches} ${pinches === 1 ? 'Prise' : 'Prisen'}`;
+        return;
+      }
+      const amount = rounded(scaled, step);
       const upper = element.dataset.upper ? rounded(Number(element.dataset.upper) * count / base, step) : null;
       const [singular, plural = singular] = element.dataset.unit.split('|');
       element.textContent = `${number(amount)}${upper && upper !== amount ? '–' + number(upper) : ''} ${amount <= 1 && (!upper || upper <= 1) ? singular : plural}`;

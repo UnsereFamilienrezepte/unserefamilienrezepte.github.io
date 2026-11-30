@@ -17,14 +17,14 @@
 
 ## Zutaten
 
-- <span data-amount="400" data-step="25" data-unit="g">400 g</span> Nüsse nach Wahl
-- <span data-amount="120" data-step="10" data-unit="g">120 g</span> brauner Rohrohrzucker
-- <span data-amount="1" data-step="0.25" data-unit="TL">1 TL</span> Salz
+- <span data-amount="400" data-step="50" data-unit="g">400 g</span> Nüsse nach Wahl
+- <span data-amount="100" data-step="50" data-unit="g">100 g</span> brauner Rohrohrzucker
+- <span data-amount="1" data-step="1" data-unit="TL" data-small-factor="8">1 TL</span> Salz
 
 ## Zubereitung
 
-1. **Rösten:** <span data-amount="400" data-step="25" data-unit="g">400 g</span> Nüsse in einer beschichteten Pfanne oder einem beschichteten Topf kurz rösten, bis sie duften.
-2. **Karamellisieren:** <span data-amount="120" data-step="10" data-unit="g">120 g</span> braunen Rohrohrzucker und <span data-amount="1" data-step="0.25" data-unit="TL">1 TL</span> Salz zügig unterrühren. Weiterrühren, bis der Zucker schmilzt und karamellisiert. Dabei gut aufpassen: Das geht schnell und die Nüsse können verbrennen.
+1. **Rösten:** <span data-amount="400" data-step="50" data-unit="g">400 g</span> Nüsse in einer beschichteten Pfanne oder einem beschichteten Topf kurz rösten, bis sie duften.
+2. **Karamellisieren:** <span data-amount="100" data-step="50" data-unit="g">100 g</span> braunen Rohrohrzucker und <span data-amount="1" data-step="1" data-unit="TL" data-small-factor="8">1 TL</span> Salz zügig unterrühren. Weiterrühren, bis der Zucker schmilzt und karamellisiert. Dabei gut aufpassen: Das geht schnell und die Nüsse können verbrennen.
 3. **Abkühlen:** Die Nüsse sofort auf einem mit Backpapier ausgelegten Backblech verteilen und auskühlen lassen.
 
 **Achtung:** Der geschmolzene Zucker ist sehr heiß.

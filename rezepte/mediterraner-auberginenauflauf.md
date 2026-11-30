@@ -15,8 +15,8 @@ Ein einfacher, saftiger vegetarischer Auberginenauflauf mit Tomaten, Mozzarella 
 
 ## Zutaten
 
-- <span data-ingredient="aubergine-gross" data-amount="2">2 große Auberginen</span>
-- <span data-ingredient="zwiebel-gross" data-amount="1">1 große Zwiebel</span>
+- <span data-ingredient="aubergine" data-amount="2">2 Auberginen</span> (groß)
+- <span data-ingredient="zwiebel" data-amount="1">1 Zwiebel</span> (groß)
 - <span data-ingredient="knoblauch" data-amount="3">3 Knoblauchzehen</span>
 - <span data-ingredient="tomaten-dose" data-amount="800">800 g</span> gehackte Tomaten (ca. 400 g pro Dose)
 - <span data-ingredient="mozzarella" data-amount="2">2 Kugeln</span> Mozzarella (125 g pro Kugel)
@@ -33,11 +33,11 @@ Ein einfacher, saftiger vegetarischer Auberginenauflauf mit Tomaten, Mozzarella 
 
 ### 1. Auberginen vorbereiten
 
-Backofen auf **220 °C Ober-/Unterhitze** vorheizen. <span data-ingredient="aubergine-gross" data-amount="2">2 große Auberginen</span> längs in etwa 1 cm dicke Scheiben schneiden. Mit einem Teil von insgesamt <span data-ingredient="oel" data-amount="3" data-upper="4">3–4 EL</span> Olivenöl bestreichen, leicht salzen und auf einem Backblech etwa **20 Minuten** rösten, bis sie leicht gebräunt sind.
+Backofen auf **220 °C Ober-/Unterhitze** vorheizen. <span data-ingredient="aubergine" data-amount="2">2 Auberginen</span> (groß) längs in etwa 1 cm dicke Scheiben schneiden. Mit einem Teil von insgesamt <span data-ingredient="oel" data-amount="3" data-upper="4">3–4 EL</span> Olivenöl bestreichen, leicht salzen und auf einem Backblech etwa **20 Minuten** rösten, bis sie leicht gebräunt sind.
 
 ### 2. Tomatensoße kochen
 
-<span data-ingredient="zwiebel-gross" data-amount="1">1 große Zwiebel</span> fein würfeln und mit etwas von den <span data-ingredient="oel" data-amount="3" data-upper="4">3–4 EL</span> Olivenöl glasig anbraten. <span data-ingredient="knoblauch" data-amount="3">3 Knoblauchzehen</span> fein hacken und kurz mitbraten. <span data-ingredient="tomaten-dose" data-amount="800">800 g</span> gehackte Tomaten, <span data-ingredient="oregano-tl" data-amount="1">1 TL</span> getrockneten Oregano, <span data-ingredient="zucker-tl" data-amount="1">1 TL</span> Zucker, Salz und Pfeffer hinzugeben. **10–15 Minuten** köcheln lassen, damit die Soße kräftig und etwas dickflüssig wird.
+<span data-ingredient="zwiebel" data-amount="1">1 Zwiebel</span> (groß) fein würfeln und mit etwas von den <span data-ingredient="oel" data-amount="3" data-upper="4">3–4 EL</span> Olivenöl glasig anbraten. <span data-ingredient="knoblauch" data-amount="3">3 Knoblauchzehen</span> fein hacken und kurz mitbraten. <span data-ingredient="tomaten-dose" data-amount="800">800 g</span> gehackte Tomaten, <span data-ingredient="oregano-tl" data-amount="1">1 TL</span> getrockneten Oregano, <span data-ingredient="zucker-tl" data-amount="1">1 TL</span> Zucker, Salz und Pfeffer hinzugeben. **10–15 Minuten** köcheln lassen, damit die Soße kräftig und etwas dickflüssig wird.
 
 ### 3. Auflauf schichten
 

@@ -11,8 +11,6 @@
 
 ## Portionsmengen
 
-- Raster und Mindestmenge je Zutat nach Küchenpraxis wählen, nicht pauschal nach Packungsgröße. Abweichungen klein halten und bei jedem einstellbaren Wert Zutaten, Schritte und aufgeteilte Mengen abgleichen.
-- Ganze Stücke: Knoblauchzehen, Eier, Lorbeerblätter, Möhren und kleine Tomaten. Halbe Stücke: Äpfel, Avocados, Limetten, Zwiebeln, Lauch, Paprika, normale Tomaten, Auberginen und Mozzarella.
-- Raster: Butter, Zucker, Linsen, Nüsse, Hack, Schmelzkäse, Crème fraîche, Schmand, Gemüsemais (abgetropft), Champignons und Sahnekäse 50 g; Milch, Mehl, Nudeln und Tomaten aus der Dose 100 g; abgetropfte Bohnen 50 g. Ganze TL, EL und Handvoll. Andere Zutaten nach Küchenpraxis runden. Im Grundrezept gelten die Originalmengen; bei Anpassungen müssen angezeigte Mengen Vielfache des Rasters sein.
-- Kleine Einheiten optional zentral mit `smallFactor`, `smallUnit` und `smallStep` gemeinsam definieren; unterhalb der Hauptschrittweite wird einmalig umgerechnet. Eine große Zwiebel entspricht näherungsweise zwei normalen, eine normale Tomate sechs Kirschtomaten. Gewichtsangaben und Abtropfgewicht unterscheiden. Bei Backwaren Verhältnisse und bei aufgeteilten Zutaten die Summe prüfen.
+- Raster und Mindestmenge je Zutat nach Küchenpraxis wählen, nicht pauschal nach Packungsgröße. Im Grundrezept gelten die Originalmengen; bei Anpassungen müssen angezeigte Mengen Vielfache des Rasters sein. Zutaten, Schritte und aufgeteilte Mengen bei jedem einstellbaren Wert abgleichen.
+- Kleine Einheiten optional zentral mit `smallFactor`, `smallUnit` und `smallStep` gemeinsam definieren; unterhalb der Hauptschrittweite wird einmalig umgerechnet. Gewichtsangaben und Abtropfgewicht unterscheiden. Bei Backwaren Verhältnisse und bei aufgeteilten Zutaten die Summe prüfen.
 - Gefäßgröße, Portionsbraten, Backform und Backzeit bei Bedarf erläutern.

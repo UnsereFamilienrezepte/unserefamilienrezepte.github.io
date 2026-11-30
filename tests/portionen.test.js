@@ -110,7 +110,7 @@ test('all recipes use defined ingredients for every selectable amount', () => {
     'pizzasuppe.md': [['gemuesemais', '285', '1 Dose Gemüsemais (425 ml; ca. 285 g Abtropfgewicht)'],
       ['oregano-tl', '1.5', '1½ TL']],
     // The four-portion guacamole is intentionally different from main's 2–3 portions.
-    'einfache-guacamole.md': [['avocado', '3', '3 reife Avocados'], ['tomate-klein', '2', '2 kleine Tomaten'],
+    'einfache-guacamole.md': [['avocado', '3', '3 Avocados'], ['tomate', '1/3', '2 Kirschtomaten'],
       ['zwiebel', '1', '1 Zwiebel'], ['knoblauch', '2', '2 Knoblauchzehen'], ['limette', '1', '1 Limette']],
   };
   for (const file of fs.readdirSync('rezepte').filter(name => name.endsWith('.md') && name !== 'AGENTS.md')) {
@@ -237,9 +237,9 @@ test('split quantities use a rounded total and retain two measurable parts', () 
   assert.deepEqual(incomplete.amounts.map(amount => amount.textContent), ['1 EL', 'Teil']);
 });
 
-test('large onions and regular tomatoes switch to smaller produce below their step', () => {
+test('onions and tomatoes use their consolidated definitions', () => {
   const cases = [
-    ['zwiebel-gross', '1 große Zwiebel', '½ Zwiebel', '½ große Zwiebel'],
+    ['zwiebel', '1 Zwiebel', '½ Zwiebel', '½ Zwiebel'],
     ['tomate', '1 Tomate', '2 Kirschtomaten', '½ Tomate'],
   ];
   for (const [ingredient, amountText, onePortion, twoPortions] of cases) {
@@ -273,5 +273,39 @@ test('invalid recipe amounts hide the control and preserve the original', () => 
     });
     assert.equal(result.control.hidden, true, amount);
     assert.equal(result.amount.textContent, 'Original', amount);
+  }
+});
+
+
+test('carrots use whole small carrots below one regular carrot', () => {
+  const settings = { amountData: { amount: '1', ingredient: 'moehre' }, amountText: '1 Möhre' };
+  for (const [count, expected] of [['1', '1 kleine Möhre'], ['2', '2 kleine Möhren'], ['3', '2 kleine Möhren'], ['4', '1 Möhre']]) {
+    assert.equal(recipe('https://example.test/recipe?menge=' + count, settings).amount.textContent, expected);
+  }
+});
+
+test('requested steps apply outside the original quantity', () => {
+  for (const [ingredient, amount, amountText, expected] of [
+    ['nudeln', '250', '250 g', '150 g'],
+    ['ricotta', '150', '150 g', '100 g'],
+    ['zucker', '120', '120 g', '60 g'],
+  ]) {
+    const settings = { amountData: { ingredient, amount }, amountText };
+    assert.equal(recipe('https://example.test/recipe?menge=2', settings).amount.textContent, expected);
+    assert.equal(recipe('https://example.test/recipe?menge=4', settings).amount.textContent, amountText);
+  }
+});
+
+test('ingredient descriptions stay in the recipe for all quantities', () => {
+  for (const [file, ingredient, description] of [
+    ['mediterraner-auberginenauflauf.md', 'aubergine', '(groß)'],
+    ['mediterraner-auberginenauflauf.md', 'zwiebel', '(groß)'],
+    ['einfache-guacamole.md', 'avocado', '(reif)'],
+    ['chili-sin-carne.md', 'paprika', '(rot)'],
+  ]) {
+    const markdown = fs.readFileSync('rezepte/' + file, 'utf8');
+    const mentions = [...markdown.matchAll(new RegExp('<span data-ingredient="' + ingredient + '"[^>]*>[^<]+</span> ([^\\n]+)', 'g'))];
+    assert.equal(mentions.length, 2, file + ' ' + ingredient);
+    for (const mention of mentions) assert.ok(mention[1].startsWith(description));
   }
 });

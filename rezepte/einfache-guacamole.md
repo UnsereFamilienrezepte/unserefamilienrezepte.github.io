@@ -15,8 +15,8 @@
 
 ## Zutaten
 
-- <span data-ingredient="avocado" data-amount="3">3 reife Avocados</span>
-- <span data-ingredient="tomate-klein" data-amount="2">2 kleine Tomaten</span>
+- <span data-ingredient="avocado" data-amount="3">3 Avocados</span> (reif)
+- <span data-ingredient="tomate" data-amount="1/3">2 Kirschtomaten</span>
 - <span data-ingredient="zwiebel" data-amount="1">1 Zwiebel</span> (klein, rot)
 - <span data-ingredient="knoblauch" data-amount="2">2 Knoblauchzehen</span>
 - <span data-ingredient="limette" data-amount="1">1 Limette</span> (Saft)
@@ -25,11 +25,11 @@
 
 ## Zubereitung
 
-1. **Avocados vorbereiten:** <span data-ingredient="avocado" data-amount="3">3 reife Avocados</span> halbieren, Kern entfernen und das Fruchtfleisch mit einem Löffel herauslösen.
+1. **Avocados vorbereiten:** <span data-ingredient="avocado" data-amount="3">3 Avocados</span> (reif) halbieren, Kern entfernen und das Fruchtfleisch mit einem Löffel herauslösen.
 
 2. **Zerdrücken:** Das Avocadofruchtfleisch in einer Schüssel mit einer Gabel zerdrücken. Die Masse darf ruhig etwas stückig bleiben.
 
-3. **Gemüse schneiden:** <span data-ingredient="tomate-klein" data-amount="2">2 kleine Tomaten</span> und <span data-ingredient="zwiebel" data-amount="1">1 Zwiebel</span> (klein, rot) fein würfeln. <span data-ingredient="knoblauch" data-amount="2">2 Knoblauchzehen</span> schälen und pressen oder fein hacken.
+3. **Gemüse schneiden:** <span data-ingredient="tomate" data-amount="1/3">2 Kirschtomaten</span> und <span data-ingredient="zwiebel" data-amount="1">1 Zwiebel</span> (klein, rot) fein würfeln. <span data-ingredient="knoblauch" data-amount="2">2 Knoblauchzehen</span> schälen und pressen oder fein hacken.
 
 4. **Vermischen:** Tomate, Zwiebel und Knoblauch zur Avocado geben. Den Saft von <span data-ingredient="limette" data-amount="1">1 Limette</span> hinzufügen und alles gut vermengen.
 

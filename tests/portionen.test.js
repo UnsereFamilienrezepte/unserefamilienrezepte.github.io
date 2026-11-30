@@ -5,7 +5,7 @@ const vm = require('node:vm');
 
 const script = fs.readFileSync('assets/js/portionen.js', 'utf8');
 
-function recipe(href, { base = 4, min = 1, max = 12, step = 1 } = {}) {
+function recipe(href, { base = 4, min = 1, max = 12, step = 1, kind = 'Portionen' } = {}) {
   const listeners = {};
   const input = {
     value: String(base), min: String(min), max: String(max), step: String(step),
@@ -15,7 +15,7 @@ function recipe(href, { base = 4, min = 1, max = 12, step = 1 } = {}) {
   const message = { textContent: '' };
   const amount = { dataset: { amount: '8', step: '1', unit: 'g' }, textContent: '8 g' };
   const control = {
-    dataset: { base: String(base) }, hidden: true,
+    dataset: { base: String(base), kind }, hidden: true,
     querySelector: selector => selector === 'input' ? input : message,
   };
   const window = {
@@ -42,9 +42,13 @@ test('loads the URL amount and falls back to four', () => {
   assert.equal(r.amount.textContent, '12 g');
 });
 
-test('supports half trays and the four tray default', () => {
-  const settings = { base: 1, min: 0.5, max: 4, step: 0.5 };
-  assert.equal(recipe('https://example.test/cake', settings).input.value, '4');
+test('defaults to one tray and restores URL amounts', () => {
+  const settings = { base: 1, min: 0.5, max: 4, step: 0.5, kind: 'Bleche' };
+  for (const suffix of ['', '?menge=0', '?menge=abc', '?menge=5']) {
+    const r = recipe('https://example.test/cake' + suffix, settings);
+    assert.equal(r.input.value, '1');
+    assert.equal(r.amount.textContent, '8 g');
+  }
   const r = recipe('https://example.test/cake?menge=0.5', settings);
   assert.equal(r.input.value, '0.5');
   assert.equal(r.amount.textContent, '4 g');

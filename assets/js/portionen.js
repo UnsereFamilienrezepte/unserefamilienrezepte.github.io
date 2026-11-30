@@ -43,7 +43,7 @@
   };
   const readUrl = () => {
     const value = new URL(window.location.href).searchParams.get('menge');
-    input.value = value !== null && valid(value) ? value : '4';
+    input.value = value !== null && valid(value) ? value : (control.dataset.kind === 'Bleche' ? '1' : '4');
     update(false);
   };
   input.addEventListener('input', () => update());

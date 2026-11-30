@@ -148,7 +148,7 @@
       const step = definition.step;
       const scaled = parseAmount(element.dataset.amount) * count / base;
       const isSplit = splitGroups.has(splitKey(element));
-      if (count === base && !isSplit && !(hasOwn(definition, 'smallFactor') && scaled < step)) {
+      if (count === base && !isSplit) {
         element.textContent = originals.get(element);
         return;
       }

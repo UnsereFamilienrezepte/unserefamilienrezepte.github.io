@@ -99,6 +99,20 @@ test('unknown ingredient keeps the original recipe and hides the control', () =>
 });
 
 test('all recipes use defined ingredients for every selectable amount', () => {
+  const expectedDefaults = {
+    'apfelkuchen-vom-blech.md': [
+      ['butter', '125', '125 g'], ['zucker', '150', '150 g'], ['zucker', '125', '125 g'],
+      ['milch', '125', '125 ml'], ['zimt-tl', '0.5', '½ TL'],
+    ],
+    'asiatisch-gebratene-nudeln.md': [['nudeln', '250', '250 g']],
+    'chili-sin-carne.md': [['chilipulver-tl', '0.5', '½–1 TL']],
+    'gebrannte-nuesse.md': [['zucker', '120', '120 g']],
+    'pizzasuppe.md': [['gemuesemais', '285', '1 Dose Gemüsemais (425 ml; ca. 285 g Abtropfgewicht)'],
+      ['oregano-tl', '1.5', '1½ TL']],
+    // The four-portion guacamole is intentionally different from main's 2–3 portions.
+    'einfache-guacamole.md': [['avocado', '3', '3 reife Avocados'], ['tomate-klein', '2', '2 kleine Tomaten'],
+      ['zwiebel', '1', '1 Zwiebel'], ['knoblauch', '2', '2 Knoblauchzehen'], ['limette', '1', '1 Limette']],
+  };
   for (const file of fs.readdirSync('rezepte').filter(name => name.endsWith('.md') && name !== 'AGENTS.md')) {
     const markdown = fs.readFileSync('rezepte/' + file, 'utf8');
     const data = text => Object.fromEntries([...text.matchAll(/data-([\w-]+)="([^"]*)"/g)]
@@ -140,6 +154,13 @@ test('all recipes use defined ingredients for every selectable amount', () => {
         if (count === 4) assert.deepEqual([total, first, rest], ['4 EL', '2 EL', '2 EL']);
       }
     }
+    input.value = settings.base;
+    inputHandler();
+    for (const [ingredient, amount, expected] of expectedDefaults[file] || []) {
+      const references = amounts.filter(item => item.dataset.ingredient === ingredient && item.dataset.amount === amount);
+      assert.ok(references.length, file + ': missing default ' + ingredient);
+      for (const reference of references) assert.equal(reference.textContent, expected, file + ': ' + ingredient);
+    }
   }
 });
 
@@ -152,7 +173,7 @@ test('smaller units work for tablespoons and support their own step', () => {
     assert.equal(recipe('https://example.test/recipe?menge=' + count, settings).amount.textContent, expected);
   }
   const half = recipe('https://example.test/recipe?menge=4', { ...settings, amountData: { amount: '0.5', ingredient: 'oel' }, amountText: '½ EL' });
-  assert.equal(half.amount.textContent, '2 TL');
+  assert.equal(half.amount.textContent, '½ EL');
 });
 
 test('invalid and incomplete small-unit definitions hide the control', () => {

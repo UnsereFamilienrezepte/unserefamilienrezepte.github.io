@@ -15,8 +15,8 @@ Eine cremige, herzhafte Suppe, die sowohl mit veganem als auch mit gemischtem Ha
 ## Zutaten
 
 - <span data-amount="400" data-step="25" data-unit="g">400 g</span> Hackfleisch **oder** veganes Hack
-- <span data-amount="3" data-step="1" data-unit="Stange Lauch|Stangen Lauch">3 Stangen Lauch</span>
-- <span data-amount="1" data-step="1" data-unit="Zwiebel|Zwiebeln">1 Zwiebel</span>
+- <span data-amount="3" data-step="0.5" data-unit="Stange Lauch|Stangen Lauch">3 Stangen Lauch</span>
+- <span data-amount="1" data-step="0.5" data-unit="Zwiebel|Zwiebeln">1 Zwiebel</span>
 - <span data-amount="1" data-step="1" data-unit="Knoblauchzehe|Knoblauchzehen">1 Knoblauchzehe</span>
 - <span data-amount="1" data-step="0.5" data-unit="EL">1 EL</span> Öl
 - <span data-amount="750" data-step="50" data-unit="ml">750 ml</span> Gemüsebrühe
@@ -30,7 +30,7 @@ Dazu passt frisches Baguette.
 
 ## Zubereitung
 
-1. **Vorbereiten:** <span data-amount="3" data-step="1" data-unit="Stange Lauch|Stangen Lauch">3 Stangen Lauch</span> längs einschneiden, gründlich waschen und in halbe Ringe schneiden. <span data-amount="1" data-step="1" data-unit="Zwiebel|Zwiebeln">1 Zwiebel</span> und <span data-amount="1" data-step="1" data-unit="Knoblauchzehe|Knoblauchzehen">1 Knoblauchzehe</span> fein würfeln.
+1. **Vorbereiten:** <span data-amount="3" data-step="0.5" data-unit="Stange Lauch|Stangen Lauch">3 Stangen Lauch</span> längs einschneiden, gründlich waschen und in halbe Ringe schneiden. <span data-amount="1" data-step="0.5" data-unit="Zwiebel|Zwiebeln">1 Zwiebel</span> und <span data-amount="1" data-step="1" data-unit="Knoblauchzehe|Knoblauchzehen">1 Knoblauchzehe</span> fein würfeln.
 2. **Hack anbraten:** <span data-amount="1" data-step="0.5" data-unit="EL">1 EL</span> Öl in einem großen Topf erhitzen und <span data-amount="400" data-step="25" data-unit="g">400 g</span> Hackfleisch oder veganes Hack kräftig anbraten, bis es leicht gebräunt und krümelig ist. Veganes Hack nach Packungsanweisung anbraten; manche Sorten brauchen nur wenige Minuten.
 3. **Gemüse dazugeben:** Zwiebel und Knoblauch kurz mitbraten. Lauch hinzufügen und etwa 5 Minuten unter gelegentlichem Rühren anschwitzen.
 4. **Köcheln:** <span data-amount="750" data-step="50" data-unit="ml">750 ml</span> Gemüsebrühe angießen und alles etwa 10–15 Minuten leicht köcheln lassen, bis der Lauch weich ist.

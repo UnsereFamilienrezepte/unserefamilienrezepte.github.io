@@ -28,7 +28,7 @@
       const amount = rounded(Number(element.dataset.amount) * count / base, step);
       const upper = element.dataset.upper ? rounded(Number(element.dataset.upper) * count / base, step) : null;
       const [singular, plural = singular] = element.dataset.unit.split('|');
-      element.textContent = `${number(amount)}${upper && upper !== amount ? '–' + number(upper) : ''} ${amount === 1 && !upper ? singular : plural}`;
+      element.textContent = `${number(amount)}${upper && upper !== amount ? '–' + number(upper) : ''} ${amount <= 1 && (!upper || upper <= 1) ? singular : plural}`;
     });
     const current = control.querySelector('.portion-current');
     current.textContent = count === base ? '' : `Angepasst auf ${number(count)} ${control.dataset.kind === 'Bleche' ? (count === 1 ? 'Blech' : 'Bleche') : (count === 1 ? 'Portion' : 'Portionen')}.`;

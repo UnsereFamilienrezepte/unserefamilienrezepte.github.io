@@ -16,11 +16,11 @@ Ein einfacher, saftiger vegetarischer Auberginenauflauf mit Tomaten, Mozzarella 
 
 ## Zutaten
 
-- <span data-amount="2" data-step="1" data-unit="große Aubergine|große Auberginen">2 große Auberginen</span>
-- <span data-amount="1" data-step="1" data-unit="große Zwiebel|große Zwiebeln">1 große Zwiebel</span>
+- <span data-amount="2" data-step="0.5" data-unit="große Aubergine|große Auberginen">2 große Auberginen</span>
+- <span data-amount="1" data-step="0.5" data-unit="große Zwiebel|große Zwiebeln">1 große Zwiebel</span>
 - <span data-amount="3" data-step="1" data-unit="Knoblauchzehe|Knoblauchzehen">3 Knoblauchzehen</span>
-- <span data-amount="2" data-step="1" data-unit="Dose gehackte Tomaten (je 400 g)|Dosen gehackte Tomaten (je 400 g)">800 g gehackte Tomaten (2 Dosen)</span>
-- <span data-amount="2" data-step="1" data-unit="Kugel Mozzarella (125 g)|Kugeln Mozzarella (je 125 g)">2 Kugeln Mozzarella (je 125 g)</span>
+- <span data-amount="800" data-step="100" data-unit="g gehackte Tomaten">800 g gehackte Tomaten (2 Dosen)</span>
+- <span data-amount="2" data-step="0.5" data-unit="Kugel Mozzarella (125 g)|Kugeln Mozzarella (je 125 g)">2 Kugeln Mozzarella (je 125 g)</span>
 - <span data-amount="60" data-step="10" data-unit="g">60 g</span> frisch geriebener Parmesan oder vegetarischer Hartkäse
 - <span data-amount="3" data-step="0.5" data-unit="EL" data-upper="4">3–4 EL</span> Olivenöl
 - <span data-amount="1" data-step="0.5" data-unit="TL">1 TL</span> getrockneter Oregano
@@ -34,15 +34,15 @@ Ein einfacher, saftiger vegetarischer Auberginenauflauf mit Tomaten, Mozzarella 
 
 ### 1. Auberginen vorbereiten
 
-Backofen auf **220 °C Ober-/Unterhitze** vorheizen. <span data-amount="2" data-step="1" data-unit="große Aubergine|große Auberginen">2 große Auberginen</span> längs in etwa 1 cm dicke Scheiben schneiden. Mit einem Teil von insgesamt <span data-amount="3" data-step="0.5" data-unit="EL" data-upper="4">3–4 EL</span> Olivenöl bestreichen, leicht salzen und auf einem Backblech etwa **20 Minuten** rösten, bis sie leicht gebräunt sind.
+Backofen auf **220 °C Ober-/Unterhitze** vorheizen. <span data-amount="2" data-step="0.5" data-unit="große Aubergine|große Auberginen">2 große Auberginen</span> längs in etwa 1 cm dicke Scheiben schneiden. Mit einem Teil von insgesamt <span data-amount="3" data-step="0.5" data-unit="EL" data-upper="4">3–4 EL</span> Olivenöl bestreichen, leicht salzen und auf einem Backblech etwa **20 Minuten** rösten, bis sie leicht gebräunt sind.
 
 ### 2. Tomatensoße kochen
 
-<span data-amount="1" data-step="1" data-unit="große Zwiebel|große Zwiebeln">1 große Zwiebel</span> fein würfeln und mit etwas von den <span data-amount="3" data-step="0.5" data-unit="EL" data-upper="4">3–4 EL</span> Olivenöl glasig anbraten. <span data-amount="3" data-step="1" data-unit="gehackte Knoblauchzehe|gehackte Knoblauchzehen">3 gehackte Knoblauchzehen</span> kurz mitbraten. <span data-amount="2" data-step="1" data-unit="Dose gehackte Tomaten (je 400 g)|Dosen gehackte Tomaten (je 400 g)">800 g gehackte Tomaten</span>, <span data-amount="1" data-step="0.5" data-unit="TL">1 TL</span> getrockneten Oregano, <span data-amount="1" data-step="0.5" data-unit="TL">1 TL</span> Zucker, Salz und Pfeffer hinzugeben. **10–15 Minuten** köcheln lassen, damit die Soße kräftig und etwas dickflüssig wird.
+<span data-amount="1" data-step="0.5" data-unit="große Zwiebel|große Zwiebeln">1 große Zwiebel</span> fein würfeln und mit etwas von den <span data-amount="3" data-step="0.5" data-unit="EL" data-upper="4">3–4 EL</span> Olivenöl glasig anbraten. <span data-amount="3" data-step="1" data-unit="gehackte Knoblauchzehe|gehackte Knoblauchzehen">3 gehackte Knoblauchzehen</span> kurz mitbraten. <span data-amount="800" data-step="100" data-unit="g gehackte Tomaten">800 g gehackte Tomaten</span>, <span data-amount="1" data-step="0.5" data-unit="TL">1 TL</span> getrockneten Oregano, <span data-amount="1" data-step="0.5" data-unit="TL">1 TL</span> Zucker, Salz und Pfeffer hinzugeben. **10–15 Minuten** köcheln lassen, damit die Soße kräftig und etwas dickflüssig wird.
 
 ### 3. Auflauf schichten
 
-In eine Auflaufform etwas Tomatensoße geben. Darauf Auberginenscheiben, gezupften Mozzarella (insgesamt <span data-amount="2" data-step="1" data-unit="Kugel à 125 g|Kugeln à 125 g">2 Kugeln à 125 g</span>), etwas Hartkäse (insgesamt <span data-amount="60" data-step="10" data-unit="g">60 g</span> Parmesan oder vegetarischer Hartkäse) und Basilikum (insgesamt <span data-amount="1" data-step="0.5" data-unit="Handvoll">1 Handvoll</span>) verteilen. Die Schichten wiederholen. Mit Tomatensoße, Mozzarella und Hartkäse abschließen.
+In eine Auflaufform etwas Tomatensoße geben. Darauf Auberginenscheiben, gezupften Mozzarella (insgesamt <span data-amount="2" data-step="0.5" data-unit="Kugel à 125 g|Kugeln à 125 g">2 Kugeln à 125 g</span>), etwas Hartkäse (insgesamt <span data-amount="60" data-step="10" data-unit="g">60 g</span> Parmesan oder vegetarischer Hartkäse) und Basilikum (insgesamt <span data-amount="1" data-step="0.5" data-unit="Handvoll">1 Handvoll</span>) verteilen. Die Schichten wiederholen. Mit Tomatensoße, Mozzarella und Hartkäse abschließen.
 
 ### 4. Überbacken
 

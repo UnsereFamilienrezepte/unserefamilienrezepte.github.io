@@ -32,4 +32,6 @@
 
 ## Tipp
 
+Größere Mengen in mehreren Durchgängen zubereiten, damit die Nüsse in der Pfanne Platz haben.
+
 Zuckerreste in der abgekühlten Pfanne und am Kochlöffel mit heißem Wasser einweichen. Bei Bedarf das Wasser in der Pfanne kurz erwärmen.

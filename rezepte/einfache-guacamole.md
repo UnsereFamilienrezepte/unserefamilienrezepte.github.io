@@ -16,23 +16,23 @@
 
 ## Zutaten
 
-- <span data-amount="2" data-step="1" data-unit="reife Avocado|reife Avocados">2 reife Avocados</span>
-- <span data-amount="1" data-step="1" data-unit="kleine Tomate|kleine Tomaten">1 kleine Tomate</span>
-- <span data-amount="0.5" data-step="0.5" data-unit="kleine rote Zwiebel|kleine rote Zwiebeln">½ kleine rote Zwiebel</span>
+- <span data-amount="2" data-step="0.25" data-unit="reife Avocado|reife Avocados">2 reife Avocados</span>
+- <span data-amount="1" data-step="0.5" data-unit="kleine Tomate|kleine Tomaten">1 kleine Tomate</span>
+- <span data-amount="0.5" data-step="0.25" data-unit="kleine rote Zwiebel|kleine rote Zwiebeln">½ kleine rote Zwiebel</span>
 - <span data-amount="1" data-step="1" data-unit="Knoblauchzehe|Knoblauchzehen">1 Knoblauchzehe</span>
-- <span data-amount="0.5" data-step="0.5" data-unit="Limette|Limetten">½ Limette</span> (Saft)
+- <span data-amount="0.5" data-step="0.25" data-unit="Limette|Limetten">½ Limette</span> (Saft)
 - Salz und Pfeffer
 - Optional: frischer Koriander und Chili
 
 ## Zubereitung
 
-1. **Avocados vorbereiten:** <span data-amount="2" data-step="1" data-unit="reife Avocado|reife Avocados">2 reife Avocados</span> halbieren, Kern entfernen und das Fruchtfleisch mit einem Löffel herauslösen.
+1. **Avocados vorbereiten:** <span data-amount="2" data-step="0.25" data-unit="reife Avocado|reife Avocados">2 reife Avocados</span> halbieren, Kern entfernen und das Fruchtfleisch mit einem Löffel herauslösen.
 
 2. **Zerdrücken:** Das Avocadofruchtfleisch in einer Schüssel mit einer Gabel zerdrücken. Die Masse darf ruhig etwas stückig bleiben.
 
-3. **Gemüse schneiden:** <span data-amount="1" data-step="1" data-unit="kleine Tomate|kleine Tomaten">1 kleine Tomate</span> und <span data-amount="0.5" data-step="0.5" data-unit="kleine rote Zwiebel|kleine rote Zwiebeln">½ kleine rote Zwiebel</span> fein würfeln. <span data-amount="1" data-step="1" data-unit="Knoblauchzehe|Knoblauchzehen">1 Knoblauchzehe</span> schälen und pressen oder fein hacken.
+3. **Gemüse schneiden:** <span data-amount="1" data-step="0.5" data-unit="kleine Tomate|kleine Tomaten">1 kleine Tomate</span> und <span data-amount="0.5" data-step="0.25" data-unit="kleine rote Zwiebel|kleine rote Zwiebeln">½ kleine rote Zwiebel</span> fein würfeln. <span data-amount="1" data-step="1" data-unit="Knoblauchzehe|Knoblauchzehen">1 Knoblauchzehe</span> schälen und pressen oder fein hacken.
 
-4. **Vermischen:** Tomate, Zwiebel und Knoblauch zur Avocado geben. Den Saft von <span data-amount="0.5" data-step="0.5" data-unit="Limette|Limetten">½ Limette</span> hinzufügen und alles gut vermengen.
+4. **Vermischen:** Tomate, Zwiebel und Knoblauch zur Avocado geben. Den Saft von <span data-amount="0.5" data-step="0.25" data-unit="Limette|Limetten">½ Limette</span> hinzufügen und alles gut vermengen.
 
 5. **Abschmecken:** Mit Salz und Pfeffer würzen. Nach Belieben fein gehackten Koriander und etwas Chili hinzufügen.
 

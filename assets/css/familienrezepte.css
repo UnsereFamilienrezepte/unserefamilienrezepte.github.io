@@ -89,3 +89,14 @@ body {
     font-size: 1.8rem;
   }
 }
+
+.portion-control {
+  padding: 0.8rem 1rem;
+  margin: 1rem 0;
+  background: #f3f5eb;
+  border-radius: 0.4rem;
+}
+.portion-control[hidden], [data-original-portion][hidden] { display: none; }
+.portion-control label { font-weight: bold; }
+.portion-control input { width: 5rem; margin-left: 0.4rem; font: inherit; }
+.portion-hint, .portion-current { display: block; margin-top: 0.4rem; font-size: 0.9em; }

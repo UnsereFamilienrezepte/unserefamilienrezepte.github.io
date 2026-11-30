@@ -14,14 +14,22 @@
     return (whole ? String(whole) : '') + part || '0';
   };
   const rounded = (value, step) => Math.max(step, Math.round((value + 1e-9) / step) * step);
-  const update = () => {
-    const count = Number(input.value);
-    if (!Number.isFinite(count) || count < Number(input.min) || count > Number(input.max) || Math.abs(count / Number(input.step) - Math.round(count / Number(input.step))) > 1e-9) {
+  const valid = value => /^(?:\d+(?:\.\d+)?|\.\d+)$/.test(value) && Number.isFinite(Number(value)) &&
+    Number(value) >= Number(input.min) && Number(value) <= Number(input.max) &&
+    Math.abs(Number(value) / Number(input.step) - Math.round(Number(value) / Number(input.step))) < 1e-9;
+  const update = (writeUrl = true) => {
+    if (!valid(input.value)) {
       input.setCustomValidity('Bitte eine gültige Menge im angegebenen Bereich wählen.');
       control.querySelector('.portion-current').textContent = 'Bitte eine gültige Menge im angegebenen Bereich wählen. Die zuletzt gültigen Mengen bleiben angezeigt.';
       return;
     }
+    const count = Number(input.value);
     input.setCustomValidity('');
+    if (writeUrl) {
+      const url = new URL(window.location.href);
+      url.searchParams.set('menge', String(count));
+      window.history.replaceState(window.history.state, '', url);
+    }
     amounts.forEach(element => {
       if (count === base) { element.textContent = originals.get(element); return; }
       const step = Number(element.dataset.step);
@@ -33,7 +41,13 @@
     const current = control.querySelector('.portion-current');
     current.textContent = '';
   };
-  input.addEventListener('input', update);
+  const readUrl = () => {
+    const value = new URL(window.location.href).searchParams.get('menge');
+    input.value = value !== null && valid(value) ? value : '4';
+    update(false);
+  };
+  input.addEventListener('input', () => update());
+  window.addEventListener('popstate', readUrl);
   control.hidden = false;
-  update();
+  readUrl();
 })();

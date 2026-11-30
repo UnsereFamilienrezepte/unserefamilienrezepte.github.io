@@ -1,7 +1,7 @@
 # Apfelkuchen vom Blech mit Streuseln
 
 <div class="portion-control" data-base="1" data-kind="Bleche" hidden>
-<label>Bleche: <input type="number" min="0.5" max="4" step="0.5" value="1" inputmode="decimal"></label>
+<label>Bleche: <input type="number" min="0.5" max="4" step="0.5" value="4" inputmode="decimal"></label>
 <span class="portion-current" aria-live="polite"></span>
 <span class="portion-hint">Das Original entspricht einem Blech von ca. 40 × 30 cm. Formfläche entsprechend anpassen; Backzeit prüfen.</span>
 </div>

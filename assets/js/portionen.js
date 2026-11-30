@@ -31,7 +31,7 @@
       element.textContent = `${number(amount)}${upper && upper !== amount ? '–' + number(upper) : ''} ${amount <= 1 && (!upper || upper <= 1) ? singular : plural}`;
     });
     const current = control.querySelector('.portion-current');
-    current.textContent = count === base ? '' : `Angepasst auf ${number(count)} ${control.dataset.kind === 'Bleche' ? (count === 1 ? 'Blech' : 'Bleche') : (count === 1 ? 'Portion' : 'Portionen')}.`;
+    current.textContent = '';
   };
   input.addEventListener('input', update);
   control.hidden = false;

@@ -3,7 +3,6 @@
 <div class="portion-control" data-base="3" data-kind="Portionen" hidden>
 <label>Portionen: <input type="number" min="1" max="12" step="1" value="3" inputmode="decimal"></label>
 <span class="portion-current" aria-live="polite"></span>
-<span class="portion-hint">Mengen sind gerundet.</span>
 </div>
 
 🌱 Vegan

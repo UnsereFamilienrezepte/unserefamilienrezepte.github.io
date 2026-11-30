@@ -1,8 +1,13 @@
 # Gebrannte Nüsse aus der Pfanne
 
+<div class="portion-control" data-base="4" data-kind="Portionen" hidden>
+<label>Portionen: <input type="number" min="1" max="12" step="1" value="4" inputmode="decimal"></label>
+<span class="portion-current" aria-live="polite"></span>
+</div>
+
 🌱 Vegan
 
-**Portionen:** 4
+**Grundrezept:** 4
 
 **Arbeitszeit:** ca. 5 Minuten
 
@@ -12,18 +17,20 @@
 
 ## Zutaten
 
-- 400 g Nüsse nach Wahl
-- 120 g brauner Rohrohrzucker
-- 1 TL Salz
+- <span data-ingredient="nuesse" data-amount="400">400 g</span> Nüsse nach Wahl
+- <span data-ingredient="zucker" data-amount="120">120 g</span> brauner Rohrohrzucker
+- <span data-ingredient="salz" data-amount="1">1 TL</span> Salz
 
 ## Zubereitung
 
-1. **Rösten:** 400 g Nüsse in einer beschichteten Pfanne oder einem beschichteten Topf kurz rösten, bis sie duften.
-2. **Karamellisieren:** 120 g braunen Rohrohrzucker und 1 TL Salz zügig unterrühren. Weiterrühren, bis der Zucker schmilzt und karamellisiert. Dabei gut aufpassen: Das geht schnell und die Nüsse können verbrennen.
+1. **Rösten:** <span data-ingredient="nuesse" data-amount="400">400 g</span> Nüsse in einer beschichteten Pfanne oder einem beschichteten Topf kurz rösten, bis sie duften.
+2. **Karamellisieren:** <span data-ingredient="zucker" data-amount="120">120 g</span> braunen Rohrohrzucker und <span data-ingredient="salz" data-amount="1">1 TL</span> Salz zügig unterrühren. Weiterrühren, bis der Zucker schmilzt und karamellisiert. Dabei gut aufpassen: Das geht schnell und die Nüsse können verbrennen.
 3. **Abkühlen:** Die Nüsse sofort auf einem mit Backpapier ausgelegten Backblech verteilen und auskühlen lassen.
 
 **Achtung:** Der geschmolzene Zucker ist sehr heiß.
 
 ## Tipp
+
+Größere Mengen in mehreren Durchgängen zubereiten, damit die Nüsse in der Pfanne Platz haben.
 
 Zuckerreste in der abgekühlten Pfanne und am Kochlöffel mit heißem Wasser einweichen. Bei Bedarf das Wasser in der Pfanne kurz erwärmen.

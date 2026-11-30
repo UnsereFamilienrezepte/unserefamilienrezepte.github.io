@@ -1,32 +1,37 @@
 # 🥑 Einfache Guacamole
 
+<div class="portion-control" data-base="4" data-kind="Portionen" hidden>
+<label>Portionen: <input type="number" min="1" max="12" step="1" value="4" inputmode="decimal"></label>
+<span class="portion-current" aria-live="polite"></span>
+</div>
+
 🌱 Vegan
 
 **Zubereitungszeit:** 10 Minuten
 
-**Portionen:** 2–3
+**Grundrezept:** 4 Portionen
 
 **Schwierigkeit:** Einfach
 
 ## Zutaten
 
-- 2 reife Avocados
-- 1 kleine Tomate
-- ½ kleine rote Zwiebel
-- 1 Knoblauchzehe
-- ½ Limette (Saft)
+- <span data-ingredient="avocado" data-amount="3">3 Avocados</span> (reif)
+- <span data-ingredient="tomate" data-amount="1/3">2 Kirschtomaten</span>
+- <span data-ingredient="zwiebel" data-amount="1">1 Zwiebel</span> (klein, rot)
+- <span data-ingredient="knoblauch" data-amount="2">2 Knoblauchzehen</span>
+- <span data-ingredient="limette" data-amount="1">1 Limette</span> (Saft)
 - Salz und Pfeffer
 - Optional: frischer Koriander und Chili
 
 ## Zubereitung
 
-1. **Avocados vorbereiten:** 2 reife Avocados halbieren, Kern entfernen und das Fruchtfleisch mit einem Löffel herauslösen.
+1. **Avocados vorbereiten:** <span data-ingredient="avocado" data-amount="3">3 Avocados</span> (reif) halbieren, Kern entfernen und das Fruchtfleisch mit einem Löffel herauslösen.
 
 2. **Zerdrücken:** Das Avocadofruchtfleisch in einer Schüssel mit einer Gabel zerdrücken. Die Masse darf ruhig etwas stückig bleiben.
 
-3. **Gemüse schneiden:** 1 kleine Tomate und ½ kleine rote Zwiebel fein würfeln. 1 Knoblauchzehe schälen und pressen oder fein hacken.
+3. **Gemüse schneiden:** <span data-ingredient="tomate" data-amount="1/3">2 Kirschtomaten</span> und <span data-ingredient="zwiebel" data-amount="1">1 Zwiebel</span> (klein, rot) fein würfeln. <span data-ingredient="knoblauch" data-amount="2">2 Knoblauchzehen</span> schälen und pressen oder fein hacken.
 
-4. **Vermischen:** Tomate, Zwiebel und Knoblauch zur Avocado geben. Den Saft von ½ Limette hinzufügen und alles gut vermengen.
+4. **Vermischen:** Tomate, Zwiebel und Knoblauch zur Avocado geben. Den Saft von <span data-ingredient="limette" data-amount="1">1 Limette</span> hinzufügen und alles gut vermengen.
 
 5. **Abschmecken:** Mit Salz und Pfeffer würzen. Nach Belieben fein gehackten Koriander und etwas Chili hinzufügen.
 

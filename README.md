@@ -34,4 +34,5 @@ Die Hinweise bei den Rezepten zeigen, wenn die Kennzeichnung von bestimmten Zuta
 ## Kuchen und Gebäck
 
 - [Apfelkuchen vom Blech mit Streuseln](rezepte/apfelkuchen-vom-blech.md) 🥚
+- [Engelsaugen](rezepte/engelsaugen.md) 🥚
 - [Schoko-Brownies](rezepte/schoko-brownies.md) 🥚

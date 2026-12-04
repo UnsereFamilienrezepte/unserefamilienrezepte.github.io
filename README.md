@@ -24,6 +24,7 @@ Die Hinweise bei den Rezepten zeigen, wenn die Kennzeichnung von bestimmten Zuta
 ## Dips
 
 - [Einfache Guacamole](rezepte/einfache-guacamole.md) 🌱
+- [Fetacreme](rezepte/fetacreme.md) 🥚
 
 ## Süßes und Knabbereien
 

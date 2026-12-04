@@ -7,8 +7,6 @@
 
 🥚 Vegetarisch
 
-**Grundrezept:** 4 Portionen
-
 **Ruhezeit:** 30 Minuten
 
 ## Zutaten

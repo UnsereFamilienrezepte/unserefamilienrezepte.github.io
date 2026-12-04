@@ -8,9 +8,9 @@
 
 🥚 Vegetarisch
 
-- **Grundrezept:** 1 Blech
-- **Zubereitungszeit:** 25 Minuten
-- **Gesamtzeit:** 55 Minuten
+**Zubereitungszeit:** 25 Minuten
+
+**Gesamtzeit:** 55 Minuten
 
 ## Zutaten
 

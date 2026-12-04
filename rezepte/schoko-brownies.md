@@ -8,11 +8,13 @@
 
 🥚 Vegetarisch
 
-- **Grundrezept:** 1 Ofenblech (ca. 40 × 30 cm); etwa 24 Brownies
-- **Zubereitungszeit:** 15 Minuten
-- **Backzeit:** 20 Minuten
-- **Gesamtzeit:** 35 Minuten
-- **Schwierigkeit:** Einfach
+**Zubereitungszeit:** 15 Minuten
+
+**Backzeit:** 20 Minuten
+
+**Gesamtzeit:** 35 Minuten
+
+**Schwierigkeit:** Einfach
 
 ## Zutaten
 

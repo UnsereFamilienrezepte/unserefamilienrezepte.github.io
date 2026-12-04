@@ -7,8 +7,6 @@
 
 🌱 Vegan
 
-**Grundrezept:** 4
-
 **Arbeitszeit:** ca. 5 Minuten
 
 **Ruhezeit:** ca. 15 Minuten

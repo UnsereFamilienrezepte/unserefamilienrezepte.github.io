@@ -7,7 +7,7 @@
 
 🌱 Vegan ohne Crème fraîche oder mit pflanzlicher Alternative; optionale Schokolade vegan
 
-Würzig, sättigend und unkompliziert – im Grundrezept für etwa **4 Portionen** in rund **35 Minuten**.
+Würzig, sättigend und unkompliziert – in rund **35 Minuten** zubereitet.
 
 ## Zutaten
 

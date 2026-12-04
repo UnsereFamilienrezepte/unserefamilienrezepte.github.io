@@ -7,9 +7,9 @@
 
 🍽️ Sonstige
 
-- **Grundrezept:** 4
-- **Zubereitungszeit:** 40 Minuten
-- **Schwierigkeit:** Ganz einfach
+**Zubereitungszeit:** 40 Minuten
+
+**Schwierigkeit:** Ganz einfach
 
 ## Zutaten
 

@@ -9,9 +9,9 @@
 
 Ein einfacher, saftiger vegetarischer Auberginenauflauf mit Tomaten, Mozzarella und einer goldbraunen Käsekruste – inspiriert von der italienischen *Parmigiana di Melanzane*.
 
-- **Grundrezept:** 3–4
-- **Zubereitungszeit:** ca. 50–60 Minuten
-- **Schwierigkeit:** Einfach
+**Zubereitungszeit:** ca. 50–60 Minuten
+
+**Schwierigkeit:** Einfach
 
 ## Zutaten
 

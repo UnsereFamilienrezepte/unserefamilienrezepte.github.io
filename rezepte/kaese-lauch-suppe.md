@@ -9,7 +9,7 @@
 
 Eine cremige, herzhafte Suppe, die sowohl mit veganem als auch mit gemischtem Hackfleisch schmeckt.
 
-**Grundrezept: 4 Portionen · ca. 35 Minuten**
+**Zeit:** ca. 35 Minuten
 
 ## Zutaten
 

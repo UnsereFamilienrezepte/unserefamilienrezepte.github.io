@@ -7,8 +7,7 @@
 
 🌱 Vegan
 
-- **Grundrezept:** 4 Personen
-- **Zeit:** ca. 25 Minuten
+**Zeit:** ca. 25 Minuten
 
 Ohne Ei, Weißkohl und spezielle asiatische Zutaten außer Sojasauce.
 

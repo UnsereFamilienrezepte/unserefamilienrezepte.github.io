@@ -9,8 +9,6 @@
 
 **Zubereitungszeit:** 10 Minuten
 
-**Grundrezept:** 4 Portionen
-
 **Schwierigkeit:** Einfach
 
 ## Zutaten

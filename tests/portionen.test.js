@@ -31,11 +31,11 @@ function recipe(href, { base = 4, min = 1, max = 12, step = 1, kind = 'Portionen
   return { input, amount, message, window, listeners, control };
 }
 
-test('loads the URL amount and falls back to four', () => {
+test('loads the URL amount and falls back to the recipe base', () => {
   for (const suffix of ['', '?menge=', '?menge=0', '?menge=13', '?menge=1.5', '?menge=abc', '?menge=0x2']) {
     const r = recipe('https://example.test/recipe' + suffix, { base: 3 });
-    assert.equal(r.input.value, '4');
-    assert.equal(r.amount.textContent, '11 EL');
+    assert.equal(r.input.value, '3');
+    assert.equal(r.amount.textContent, '8 EL');
   }
   const r = recipe('https://example.test/recipe?menge=6');
   assert.equal(r.input.value, '6');
@@ -122,9 +122,8 @@ test('all recipes use defined ingredients for every selectable amount', () => {
       .map(match => ({ dataset: data(match[1]), textContent: match[2] }));
     assert.ok(amounts.length, file);
     let inputHandler;
-    const cake = settings.kind === 'Bleche';
-    const input = { value: settings.base, min: cake ? '0.5' : '1', max: cake ? '4' : '12',
-      step: cake ? '0.5' : '1', setCustomValidity() {}, addEventListener(event, callback) { inputHandler = callback; } };
+    const inputSettings = Object.fromEntries([...markdown.match(/<input[^>]*>/)[0].matchAll(/(min|max|step)="([^"]+)"/g)].map(match => [match[1], match[2]]));
+    const input = { value: settings.base, ...inputSettings, setCustomValidity() {}, addEventListener(event, callback) { inputHandler = callback; } };
     const message = { textContent: '' };
     const control = { dataset: settings, hidden: true, querySelector: s => s === 'input' ? input : message };
     const window = { location: { href: 'https://example.test/' },
@@ -136,6 +135,9 @@ test('all recipes use defined ingredients for every selectable amount', () => {
       const references = new Map();
       for (const amount of amounts) {
         assert.doesNotMatch(amount.textContent, /NaN|undefined/, file + ': ' + count);
+        if (/Prise/.test(amount.textContent)) {
+          assert.doesNotMatch(amount.textContent, /[¼½¾.,]/, file + ': ' + count + ': ' + amount.textContent);
+        }
         const key = JSON.stringify(amount.dataset);
         if (references.has(key)) assert.equal(amount.textContent, references.get(key), file + ': ' + count);
         references.set(key, amount.textContent);

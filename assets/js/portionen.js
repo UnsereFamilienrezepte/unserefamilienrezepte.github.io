@@ -53,7 +53,7 @@
     'ricotta': { step: 50, unit: "g" },
     'sahnekaese': { step: 50, unit: "g" },
     'salz': { step: 1, unit: "TL", smallFactor: 8, smallUnit: "Prise|Prisen", smallStep: 1 },
-    'salz-prise': { step: 0.25, unit: "Prise|Prisen" },
+    'salz-prise': { step: 1, unit: "Prise|Prisen" },
     'schmelzkaese': { step: 50, unit: "g" },
     'schokolade': { step: 25, unit: "g" },
     'spekulatius-broesel-tl': { step: 0.25, unit: "TL" },

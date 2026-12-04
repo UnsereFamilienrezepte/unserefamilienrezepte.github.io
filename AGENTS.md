@@ -9,6 +9,11 @@ Dieses Repository sammelt Familienrezepte als Markdown. Die Rezepte liegen unter
 - Für diese Sammlung gilt der Auberginenauflauf auch mit Parmesan als vegetarisch. Der Hinweis auf vegetarischen Hartkäse im Rezept bleibt erhalten.
 - Bewahre bestehende Rezepte und ihre Links. Füge keine Abhängigkeiten oder Build-Schritte ohne entsprechenden Auftrag hinzu.
 
+## Portionseinstellung
+
+- Baue die Portionseinstellung bei jedem neuen Rezept ein. Zeichne die Mengen in Zutatenliste und Zubereitung für die Anpassung aus und prüfe alle einstellbaren Portionsmengen.
+- Prüfe die Zutaten-IDs in `assets/js/portionen.js`. Ergänze für neue Zutaten, die dort noch nicht definiert sind, eine passende Definition mit küchenpraktischer Einheit und Schrittweite.
+
 ## Prüfen und veröffentlichen
 
 - Prüfe vor Änderungen den Git-Status und erhalte vorhandene, nicht zum Auftrag gehörende Änderungen.

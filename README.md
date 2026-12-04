@@ -27,6 +27,7 @@ Die Hinweise bei den Rezepten zeigen, wenn die Kennzeichnung von bestimmten Zuta
 
 ## Süßes und Knabbereien
 
+- [Crêpes](rezepte/crepes.md) 🥚
 - [Gebrannte Nüsse aus der Pfanne](rezepte/gebrannte-nuesse.md) 🌱
 
 ## Kuchen und Gebäck

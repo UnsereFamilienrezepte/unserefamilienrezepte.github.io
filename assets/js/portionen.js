@@ -15,7 +15,9 @@
     'creme-fraiche': { step: 50, unit: "g" },
     'dose-mais': { step: 0.5, unit: "Dose|Dosen" },
     'ei': { step: 1, unit: "Ei|Eier" },
+    'erdnussbutter': { step: 5, unit: "g" },
     'essig-tl': { step: 1, unit: "TL" },
+    'frischkaese': { step: 5, unit: "g" },
     'gemuesebruehe': { step: 50, unit: "ml" },
     'gemuesebruehepulver-tl': { step: 1, unit: "TL", smallFactor: 8, smallUnit: "Prise|Prisen", smallStep: 1 },
     'gemuesemais': { step: 50, unit: "g Gemüsemais (Abtropfgewicht)" },
@@ -41,15 +43,20 @@
     'oregano-tl': { step: 1, unit: "TL", smallFactor: 8, smallUnit: "Prise|Prisen", smallStep: 1 },
     'paprika': { step: 0.5, unit: "Paprika" },
     'paprikapulver-tl': { step: 1, unit: "TL", smallFactor: 8, smallUnit: "Prise|Prisen", smallStep: 1 },
+    'puderzucker': { step: 5, unit: "g" },
     'pfeffer-tl': { step: 1, unit: "TL", smallFactor: 8, smallUnit: "Prise|Prisen", smallStep: 1 },
     'ricotta': { step: 50, unit: "g" },
     'sahnekaese': { step: 50, unit: "g" },
     'salz': { step: 1, unit: "TL", smallFactor: 8, smallUnit: "Prise|Prisen", smallStep: 1 },
+    'salz-prise': { step: 0.25, unit: "Prise|Prisen" },
     'schmelzkaese': { step: 50, unit: "g" },
     'schokolade': { step: 25, unit: "g" },
+    'spekulatius-broesel-tl': { step: 0.25, unit: "TL" },
     'senf-tl': { step: 1, unit: "TL" },
     'sesam': { step: 1, unit: "EL", smallFactor: 3, smallUnit: "TL", smallStep: 1 },
     'sojasauce-el': { step: 1, unit: "EL", smallFactor: 3, smallUnit: "TL", smallStep: 1 },
+    'spekulatius': { step: 10, unit: "g" },
+    'stueck': { step: 1, unit: "Stück" },
     'tomate': { step: 0.5, unit: "Tomate|Tomaten", smallFactor: 6, smallUnit: "Kirschtomate|Kirschtomaten", smallStep: 1 },
     'tomaten-dose': { step: 100, unit: "g" },
     'tomatenmark': { step: 1, unit: "EL", smallFactor: 3, smallUnit: "TL", smallStep: 1 },
@@ -180,7 +187,7 @@
   };
   const readUrl = () => {
     const value = new URL(window.location.href).searchParams.get('menge');
-    input.value = value !== null && valid(value) ? value : (control.dataset.kind === 'Bleche' ? '1' : '4');
+    input.value = value !== null && valid(value) ? value : String(base);
     update(false);
   };
   input.addEventListener('input', () => update());

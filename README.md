@@ -29,6 +29,7 @@ Die Hinweise bei den Rezepten zeigen, wenn die Kennzeichnung von bestimmten Zuta
 
 - [Crêpes](rezepte/crepes.md) 🥚
 - [Gebrannte Nüsse aus der Pfanne](rezepte/gebrannte-nuesse.md) 🌱
+- [Spekulatius-Pralinen](rezepte/spekulatius-pralinen.md) 🥚
 
 ## Kuchen und Gebäck
 

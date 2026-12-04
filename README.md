@@ -25,6 +25,7 @@ Die Hinweise bei den Rezepten zeigen, wenn die Kennzeichnung von bestimmten Zuta
 
 - [Einfache Guacamole](rezepte/einfache-guacamole.md) 🌱
 - [Fetacreme](rezepte/fetacreme.md) 🥚
+- [Joghurt-Tahin-Dip](rezepte/joghurt-tahin-dip.md) 🥚
 - [Rote-Linsen-Creme](rezepte/rote-linsen-creme.md) 🌱
 
 ## Süßes und Knabbereien

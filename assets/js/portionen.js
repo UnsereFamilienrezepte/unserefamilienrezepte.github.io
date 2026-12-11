@@ -77,6 +77,7 @@
     'vanillezucker-paeckchen': { step: 0.5, unit: "Packung|Packungen" },
     'wasser-el': { step: 1, unit: "EL", smallFactor: 3, smallUnit: "TL", smallStep: 1 },
     'wasser-ml': { step: 25, unit: "ml" },
+    'wrap': { step: 1, unit: "Wrap|Wraps" },
     'zimt-tl': { step: 1, unit: "TL", smallFactor: 8, smallUnit: "Prise|Prisen", smallStep: 1 },
     'zitronenschale-tl': { step: 0.25, unit: "TL" },
     'zitronensaft-tl': { step: 0.5, unit: "TL" },
